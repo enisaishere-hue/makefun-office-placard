@@ -5,6 +5,8 @@ A placard for the office mug that has survived every meeting, every
 reorg, every round of layoffs: it has seen things, it says nothing,
 and that is the whole management philosophy.
 
+One line is the whole placard: anything longer would not fit on the mug, or in the meeting.
+
 Writes the placard line to entry.txt in the output directory, taken
 from MAKEFUN_OUTPUT_DIR (default /output) or from the first argument.
 """
